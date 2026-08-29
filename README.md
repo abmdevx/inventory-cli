@@ -25,7 +25,6 @@ A console-based, multi-role **E-Commerce Inventory Management System** built in 
 - [Known Limitations](#-known-limitations)
 - [Possible Future Improvements](#-possible-future-improvements)
 - [Documentation](#-documentation)
-- [License](#-license)
 
 ---
 
